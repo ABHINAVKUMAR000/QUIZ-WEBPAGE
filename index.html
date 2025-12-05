@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>QUIZ Galaxy</h1>
+        
+        <div id="name-input">
+            <h2>Welcome to the Quiz Webpage!</h2>
+            <p>Please enter your name to start:</p>
+            <input type="text" id="user-name" placeholder="Enter your name">
+            <button onclick="startApp()">Start</button>
+        </div>
+        
+        <div id="welcome" style="display: none;">
+            <h2 id="welcome-msg"></h2>
+            <div class="quiz-selector">
+                <button onclick="startQuiz('c')">C Programming</button>
+                <button onclick="startQuiz('cpp')">C++ Programming</button>
+                <button onclick="startQuiz('html')">HTML</button>
+                <button onclick="startQuiz('js')">JavaScript</button>
+                <button onclick="startQuiz('os')">Operating Systems</button>
+            </div>
+        </div>
+        
+        <div id="quiz" class="quiz" style="display: none;">
+            <h2 id="quiz-title"></h2>
+            <div id="question-container"></div>
+            <div class="navigation">
+                <button id="prev-btn" onclick="prevQuestion()" disabled>Previous</button>
+                <button id="next-btn" onclick="nextQuestion()">Next</button>
+                <button id="submit-btn" onclick="submitQuiz()" style="display: none;">Submit</button>
+            </div>
+        </div>
+        
+        <div id="results" class="results" style="display: none;">
+            <h2>Quiz Results</h2>
+            <p id="score"></p>
+            <div id="wrong-questions"></div>
+            <button onclick="resetQuiz()">Back to Home</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
